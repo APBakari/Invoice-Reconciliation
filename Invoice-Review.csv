@@ -1,0 +1,61 @@
+Invoice ID,Vendor,Department,PO Number,PO Amount,Invoice Amount,Approval,Variance,Status,Next Action
+INV-3010,Cedar Office,Finance,PO-8110,634.25,634.25,Approved,0,Ready,Ready for processing
+INV-3015,Mesa Shipping,Finance,PO-8115,608.75,608.75,Approved,0,Ready,Ready for processing
+INV-3024,Cedar Office,IT,PO-8124,136.75,124.75,Approved,-12,Amount Mismatch,Verify underbilling
+INV-3046,Cedar Office,Operations,PO-8146,302,302,,0,Missing Approval,Request department approval
+INV-3039,Harbor Supply,IT,PO-8139,354.25,354.25,Approved,0,Ready,Ready for processing
+INV-3041,Harbor Supply,Operations,PO-8141,61.25,61.25,Approved,0,Ready,Ready for processing
+INV-3009,Harbor Supply,IT,PO-8109,712.75,712.75,Approved,0,Ready,Ready for processing
+INV-3021,Mesa Shipping,Operations,PO-8121,822.5,822.5,Approved,0,Ready,Ready for processing
+INV-3045,Harbor Supply,Finance,PO-8145,95.75,95.75,Approved,0,Ready,Ready for processing
+INV-3027,Bay Paper,Human Resources,PO-8127,67.5,67.5,Approved,0,Ready,Ready for processing
+INV-3019,Bay Paper,IT,PO-8119,191.5,191.5,Approved,0,Ready,Ready for processing
+INV-3058,Juniper Print,Facilities,PO-8158,488,488,Approved,0,Ready,Ready for processing
+INV-3004,Cedar Office,IT,PO-8104,777.75,777.75,,0,Missing Approval,Request department approval
+INV-3014,Harbor Supply,IT,PO-8114,111.25,111.25,Approved,0,Ready,Ready for processing
+INV-3003,Mesa Shipping,Facilities,PO-8103,587.25,587.25,Approved,0,Ready,Ready for processing
+INV-3040,Mesa Shipping,Finance,PO-8140,231.5,231.5,Approved,0,Ready,Ready for processing
+INV-3018,Cedar Office,Facilities,PO-8118,751,751,Approved,0,Ready,Ready for processing
+INV-3025,Mesa Shipping,Finance,PO-8125,691.25,691.25,Approved,0,Ready,Ready for processing
+INV-3059,Bay Paper,IT,PO-8159,172.75,204.75,Approved,32,Amount Mismatch,Investigate overbilling
+INV-3007,Juniper Print,Human Resources,PO-8107,284.5,329.5,Approved,45,Amount Mismatch,Investigate overbilling
+INV-3032,Cedar Office,Human Resources,PO-8132,416,501,Approved,85,Amount Mismatch,Investigate overbilling
+INV-3011,Juniper Print,Operations,PO-8111,889.75,889.75,Approved,0,Ready,Ready for processing
+INV-3020,Harbor Supply,Finance,PO-8120,294.5,294.5,Approved,0,Ready,Ready for processing
+INV-3006,Harbor Supply,Operations,PO-8106,249.5,249.5,Approved,0,Ready,Ready for processing
+INV-3008,Cedar Office,Facilities,PO-8108,818,818,Approved,0,Ready,Ready for processing
+INV-3043,Juniper Print,Facilities,PO-8143,242,242,Approved,0,Ready,Ready for processing
+INV-3042,Cedar Office,Human Resources,PO-8142,170,170,Approved,0,Ready,Ready for processing
+INV-3047,Juniper Print,Human Resources,PO-8147,147.25,147.25,Approved,0,Ready,Ready for processing
+INV-3022,Harbor Supply,Human Resources,PO-8122,504,504,Approved,0,Ready,Ready for processing
+INV-3052,Bay Paper,Human Resources,PO-8152,78.5,78.5,Approved,0,Ready,Ready for processing
+INV-3033,Mesa Shipping,Facilities,PO-8133,289.25,289.25,Approved,0,Ready,Ready for processing
+INV-3034,Harbor Supply,IT,PO-8134,121.75,121.75,Approved,0,Ready,Ready for processing
+INV-3036,Bay Paper,Operations,PO-8136,289.5,289.5,Approved,0,Ready,Ready for processing
+INV-3031,Cedar Office,Operations,PO-8131,900.75,900.75,Approved,0,Ready,Ready for processing
+INV-3048,Harbor Supply,Facilities,PO-8148,145.5,145.5,Approved,0,Ready,Ready for processing
+INV-3030,Cedar Office,Finance,PO-8130,40.75,40.75,Approved,0,Ready,Ready for processing
+INV-3016,Bay Paper,Operations,PO-8116,388.5,388.5,Approved,0,Ready,Ready for processing
+INV-3001,Harbor Supply,Operations,PO-8101,867.75,867.75,Approved,0,Ready,Ready for processing
+INV-3044,Cedar Office,IT,PO-8144,489.25,489.25,Approved,0,Ready,Ready for processing
+INV-3026,Juniper Print,Operations,PO-8126,403.5,403.5,Approved,0,Ready,Ready for processing
+INV-3035,Bay Paper,Finance,PO-8135,165.25,165.25,Approved,0,Ready,Ready for processing
+INV-3051,Mesa Shipping,Operations,PO-8151,906.75,906.75,Approved,0,Ready,Ready for processing
+INV-3028,Mesa Shipping,Facilities,PO-8128,321,321,Approved,0,Ready,Ready for processing
+INV-3050,Bay Paper,Finance,PO-8150,605.75,605.75,Approved,0,Ready,Ready for processing
+INV-3029,Cedar Office,IT,PO-8129,655,655,Approved,0,Ready,Ready for processing
+INV-3054,Juniper Print,IT,PO-8154,250.25,250.25,Approved,0,Ready,Ready for processing
+INV-3055,Harbor Supply,Finance,PO-8155,498,498,Approved,0,Ready,Ready for processing
+INV-3012,Mesa Shipping,Human Resources,PO-8112,616.25,616.25,Approved,0,Ready,Ready for processing
+INV-3053,Mesa Shipping,Facilities,PO-8153,103.75,103.75,Approved,0,Ready,Ready for processing
+INV-3037,Bay Paper,Human Resources,PO-8137,78.75,78.75,Approved,0,Ready,Ready for processing
+INV-3056,Juniper Print,Operations,PO-8156,437.25,437.25,Approved,0,Ready,Ready for processing
+INV-3060,Cedar Office,Finance,PO-8160,389.25,389.25,Approved,0,Ready,Ready for processing
+INV-3057,Mesa Shipping,Human Resources,PO-8157,513.5,513.5,Approved,0,Ready,Ready for processing
+INV-3038,Cedar Office,Facilities,PO-8138,143.5,143.5,Approved,0,Ready,Ready for processing
+INV-3017,Harbor Supply,Human Resources,PO-8117,455.5,455.5,Approved,0,Ready,Ready for processing
+INV-3049,Cedar Office,IT,PO-8149,70.75,70.75,Approved,0,Ready,Ready for processing
+INV-3023,Bay Paper,Facilities,PO-8123,502.5,502.5,,0,Missing Approval,Request department approval
+INV-3005,Juniper Print,Finance,PO-8105,629.75,629.75,Approved,0,Ready,Ready for processing
+INV-3013,Harbor Supply,Facilities,PO-8113,807.5,807.5,Approved,0,Ready,Ready for processing
+INV-3002,Mesa Shipping,Human Resources,PO-8102,182,182,Approved,0,Ready,Ready for processing
